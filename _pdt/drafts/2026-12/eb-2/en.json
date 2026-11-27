@@ -1,5 +1,5 @@
 {
- "facts_hash": "2fdaa71b58cd2c2e",
+ "facts_hash": "b6319c541a7856c6",
  "written": "2026-11-27",
  "model": "claude-sonnet-5-5",
  "attempts": 1,
@@ -9,59 +9,54 @@
  },
  "draft": {
   "summary": [
-   "In the December 2026 Visa Bulletin, EB-2 Final Action Dates (Table A) did not change for All other countries, China, India, Mexico or the Philippines.",
-   "Dates for Filing (Table B) did not change for any of those five either.",
-   "The Final Action Date is Apr 1, 2025 for All other countries, Mexico and the Philippines, Oct 1, 2021 for China, and Nov 1, 2013 for India."
+   "In the December 2026 Visa Bulletin, EB-2 Final Action Dates (Table A) did not change for All other countries, China (mainland-born), India, Mexico or the Philippines.",
+   "EB-2 Dates for Filing (Table B) also did not change from November 2026 for any of those five.",
+   "USCIS says employment-based applicants use the Dates for Filing chart (Table B) for Form I-485 this month."
   ],
   "sections": [
    {
     "heading": "EB-2 Final Action Dates were unchanged in December 2026",
     "paragraphs": [
-     "The EB-2 Final Action Dates (Table A) in the December 2026 bulletin match the November 2026 bulletin for all five columns. A Final Action Date is the cutoff used to decide whether a green card can be approved for a given priority date.",
-     "All other countries, Mexico and the Philippines each stay at Apr 1, 2025. China (mainland-born) stays at Oct 1, 2021. India stays at Nov 1, 2013. Because nothing moved, there is no largest move to report this month."
+     "For EB-2 Advanced Degree Professionals, the Final Action Dates (Table A) in December 2026 match November 2026 in all five columns. All other countries, Mexico and the Philippines are each at Apr 1, 2025. China (mainland-born) is at Oct 1, 2021. India is at Nov 1, 2013.",
+     "Because nothing moved, there is no largest advance or retrogression to point to this month."
     ]
    },
    {
-    "heading": "EB-2 Dates for Filing (Table B) are later than Final Action Dates",
+    "heading": "EB-2 Dates for Filing are unchanged and USCIS is accepting Table B",
     "paragraphs": [
-     "The EB-2 Dates for Filing (Table B) were also unchanged from November 2026 to December 2026. All other countries, Mexico and the Philippines stay at Mar 15, 2026. China (mainland-born) stays at Jan 1, 2023. India stays at Jan 15, 2015.",
-     "Table B dates are further ahead than Table A dates. The gap is 348 days (≈11.4 months) for All other countries, Mexico and the Philippines. It is 457 days (≈15.0 months) for China and 440 days (≈14.5 months) for India."
+     "The EB-2 Dates for Filing (Table B) are the same as in November 2026. All other countries, Mexico and the Philippines are at Mar 15, 2026. China (mainland-born) is at Jan 1, 2023. India is at Jan 15, 2015.",
+     "For December 2026, USCIS says employment-based applicants use the Dates for Filing chart (Table B) for Form I-485. If your EB-2 priority date is earlier than the Table B date for your country, you may be able to file your adjustment of status application this month. Other eligibility requirements still apply.",
+     "Table B dates are later than Table A dates. For EB-2, Table B is 348 days (≈11.4 months) ahead of Table A for All other countries, Mexico and the Philippines. It is 457 days (≈15.0 months) ahead for China (mainland-born) and 440 days (≈14.5 months) ahead for India."
     ]
    },
    {
     "heading": "EB-2 Final Action Dates over the last 6 and 12 bulletins",
     "paragraphs": [
-     "This history covers Table A only. For All other countries, Mexico and the Philippines, the last 6 bulletins (since June 2026) went from Current (C) to Apr 1, 2025. In that span the date advanced in 1 bulletin, was unchanged in 4 and retrogressed in 1. Moving from Current to a specific date is a retrogression. Over the last 12 bulletins (since December 2025), these three went from Feb 1, 2024 to Apr 1, 2025, a net +425 days (≈14.0 months). They advanced in 4, were unchanged in 7 and retrogressed in 1.",
-     "China (mainland-born) moved from Sep 1, 2021 to Oct 1, 2021 over the last 6 bulletins, a net +30 days (≈1.0 months). It advanced in 1, was unchanged in 5 and retrogressed in 0. Over the last 12 bulletins it moved from Jun 1, 2021 to Oct 1, 2021, a net +122 days (≈4.0 months), advancing in 2, unchanged in 10 and retrogressed in 0.",
-     "India moved from Sep 1, 2013 to Nov 1, 2013 over the last 6 bulletins, a net +61 days (≈2.0 months). It advanced in 1, was unchanged in 4 and retrogressed in 1. Over the last 12 bulletins it moved from May 15, 2013 to Nov 1, 2013, a net +170 days (≈5.6 months), advancing in 4, unchanged in 6 and retrogressed in 2."
-    ]
-   },
-   {
-    "heading": "Check which chart USCIS accepts for Form I-485",
-    "paragraphs": [
-     "Whether you may be able to file Form I-485 depends on which chart USCIS accepts for employment-based applicants in December 2026. Check the USCIS filing charts page to see whether it points to Final Action Dates (Table A) or Dates for Filing (Table B). Other eligibility requirements still apply."
+     "This history covers EB-2 Final Action Dates (Table A) only. For All other countries, Mexico and the Philippines, the last 6 bulletins (since June 2026) went from Current (C) to Apr 1, 2025. That included 1 advance, 4 unchanged bulletins and 1 retrogression. Over the last 12 bulletins (since December 2025), the date went from Feb 1, 2024 to Apr 1, 2025, net +425 days (≈14.0 months). It advanced in 4, was unchanged in 7 and retrogressed in 1.",
+     "For China (mainland-born), the last 6 bulletins went from Sep 1, 2021 to Oct 1, 2021, net +30 days (≈1.0 months), with 1 advance, 5 unchanged and 0 retrogressions. Over 12 bulletins it went from Jun 1, 2021 to Oct 1, 2021, net +122 days (≈4.0 months), with 2 advances, 10 unchanged and 0 retrogressions.",
+     "For India, the last 6 bulletins went from Sep 1, 2013 to Nov 1, 2013, net +61 days (≈2.0 months). It advanced in 1, was unchanged in 4 and retrogressed in 1. Over 12 bulletins it went from May 15, 2013 to Nov 1, 2013, net +170 days (≈5.6 months). It advanced in 4, was unchanged in 6 and retrogressed in 2."
     ]
    }
   ],
   "faq": [
    {
-    "q": "Did EB-2 dates move in the December 2026 Visa Bulletin?",
-    "a": "No. EB-2 Final Action Dates (Table A) and Dates for Filing (Table B) were unchanged from November 2026 for All other countries, China, India, Mexico and the Philippines."
+    "q": "Did the EB-2 Final Action Dates change in the December 2026 Visa Bulletin?",
+    "a": "No. EB-2 Final Action Dates (Table A) are unchanged from November 2026 for All other countries, China (mainland-born), India, Mexico and the Philippines. The dates are Apr 1, 2025 for All other countries, Mexico and the Philippines, Oct 1, 2021 for China, and Nov 1, 2013 for India."
    },
    {
-    "q": "What is the EB-2 India Final Action Date for December 2026?",
-    "a": "The EB-2 India Final Action Date is Nov 1, 2013, the same as in November 2026. The EB-2 India Date for Filing is Jan 15, 2015, also unchanged. That puts Table B 440 days (≈14.5 months) ahead of Table A for India."
+    "q": "Which chart does USCIS accept for EB-2 Form I-485 in December 2026?",
+    "a": "USCIS says employment-based applicants use the Dates for Filing chart (Table B) this month. If your priority date is earlier than the Table B date for your country, you may be able to file. Other eligibility requirements still apply."
    },
    {
-    "q": "What is the EB-2 China Final Action Date for December 2026?",
-    "a": "The EB-2 China (mainland-born) Final Action Date is Oct 1, 2021, unchanged from November 2026. The Date for Filing is Jan 1, 2023, also unchanged. Table B is 457 days (≈15.0 months) ahead of Table A for China."
+    "q": "What is the EB-2 India Dates for Filing date for December 2026?",
+    "a": "It is Jan 15, 2015, unchanged from November 2026. That is 440 days (≈14.5 months) later than the India Final Action Date of Nov 1, 2013. Table B is the Dates for Filing chart, and Table A is the Final Action Dates chart."
    },
    {
-    "q": "Which chart should I use to file an I-485 in December 2026?",
-    "a": "Check the USCIS filing charts page. It shows whether employment-based applicants use Final Action Dates (Table A) or Dates for Filing (Table B) for Form I-485 this month. If your priority date is earlier than the cutoff on that chart, you may be able to file. Other eligibility requirements still apply."
+    "q": "How far ahead is EB-2 Table B of Table A for China?",
+    "a": "For China (mainland-born), the Table B date of Jan 1, 2023 is 457 days (≈15.0 months) ahead of the Table A date of Oct 1, 2021. Both dates are unchanged from November 2026."
    }
   ],
-  "meta_description": "December 2026 Visa Bulletin EB-2: Final Action Dates and Dates for Filing unchanged for China, India, Mexico, Philippines, All other countries."
+  "meta_description": "December 2026 Visa Bulletin EB-2: Final Action Dates and Dates for Filing were unchanged from November for each of the five columns."
  },
- "facts": "Language: en\nBulletin: December 2026 Visa Bulletin, released Nov 27, 2026\nPrevious bulletin: November 2026\nCategory group: EB-2\n\nWhich chart USCIS accepts for I-485 this month: Check the USCIS filing charts page to see whether employment-based applicants must use the Final Action Dates chart (Table A) or the Dates for Filing chart (Table B) to file Form I-485 in December 2026.\n\n== EB-2 Advanced Degree Professionals (EB-2) ==\nSummary: In the December 2026 Visa Bulletin, EB-2 Final Action Dates held steady for 5.\nFinal Action Dates (Table A):\n- All other countries: December 2026 Apr 1, 2025; November 2026 Apr 1, 2025; No change\n- China (mainland-born): December 2026 Oct 1, 2021; November 2026 Oct 1, 2021; No change\n- India: December 2026 Nov 1, 2013; November 2026 Nov 1, 2013; No change\n- Mexico: December 2026 Apr 1, 2025; November 2026 Apr 1, 2025; No change\n- Philippines: December 2026 Apr 1, 2025; November 2026 Apr 1, 2025; No change\nDates for Filing (Table B):\n- All other countries: December 2026 Mar 15, 2026; November 2026 Mar 15, 2026; No change\n- China (mainland-born): December 2026 Jan 1, 2023; November 2026 Jan 1, 2023; No change\n- India: December 2026 Jan 15, 2015; November 2026 Jan 15, 2015; No change\n- Mexico: December 2026 Mar 15, 2026; November 2026 Mar 15, 2026; No change\n- Philippines: December 2026 Mar 15, 2026; November 2026 Mar 15, 2026; No change\nHow far ahead is Table B?\n- All other countries: Table B is 348 days (≈11.4 months) ahead of Table A.\n- China (mainland-born): Table B is 457 days (≈15.0 months) ahead of Table A.\n- India: Table B is 440 days (≈14.5 months) ahead of Table A.\n- Mexico: Table B is 348 days (≈11.4 months) ahead of Table A.\n- Philippines: Table B is 348 days (≈11.4 months) ahead of Table A.\nLast 6 and 12 months (Final Action Dates (Table A)):\n- All other countries: Last 6 bulletins (since June 2026): Current (C) → Apr 1, 2025. Advanced in 1, unchanged in 4, retrogressed in 1.\n- All other countries: Last 12 bulletins (since December 2025): Feb 1, 2024 → Apr 1, 2025, net +425 days (≈14.0 months). Advanced in 4, unchanged in 7, retrogressed in 1.\n- China (mainland-born): Last 6 bulletins (since June 2026): Sep 1, 2021 → Oct 1, 2021, net +30 days (≈1.0 months). Advanced in 1, unchanged in 5, retrogressed in 0.\n- China (mainland-born): Last 12 bulletins (since December 2025): Jun 1, 2021 → Oct 1, 2021, net +122 days (≈4.0 months). Advanced in 2, unchanged in 10, retrogressed in 0.\n- India: Last 6 bulletins (since June 2026): Sep 1, 2013 → Nov 1, 2013, net +61 days (≈2.0 months). Advanced in 1, unchanged in 4, retrogressed in 1.\n- India: Last 12 bulletins (since December 2025): May 15, 2013 → Nov 1, 2013, net +170 days (≈5.6 months). Advanced in 4, unchanged in 6, retrogressed in 2.\n- Mexico: Last 6 bulletins (since June 2026): Current (C) → Apr 1, 2025. Advanced in 1, unchanged in 4, retrogressed in 1.\n- Mexico: Last 12 bulletins (since December 2025): Feb 1, 2024 → Apr 1, 2025, net +425 days (≈14.0 months). Advanced in 4, unchanged in 7, retrogressed in 1.\n- Philippines: Last 6 bulletins (since June 2026): Current (C) → Apr 1, 2025. Advanced in 1, unchanged in 4, retrogressed in 1.\n- Philippines: Last 12 bulletins (since December 2025): Feb 1, 2024 → Apr 1, 2025, net +425 days (≈14.0 months). Advanced in 4, unchanged in 7, retrogressed in 1."
+ "facts": "Language: en\nBulletin: December 2026 Visa Bulletin, released Nov 27, 2026\nPrevious bulletin: November 2026\nCategory group: EB-2\n\nWhich chart USCIS accepts for I-485 this month: For December 2026, USCIS says employment-based applicants must use the Dates for Filing chart (Table B) to file Form I-485. If your priority date is earlier than the Table B date for your category and country, you may be able to file your adjustment of status application this month (other eligibility requirements still apply).\n\n== EB-2 Advanced Degree Professionals (EB-2) ==\nSummary: In the December 2026 Visa Bulletin, EB-2 Final Action Dates held steady for 5.\nFinal Action Dates (Table A):\n- All other countries: December 2026 Apr 1, 2025; November 2026 Apr 1, 2025; No change\n- China (mainland-born): December 2026 Oct 1, 2021; November 2026 Oct 1, 2021; No change\n- India: December 2026 Nov 1, 2013; November 2026 Nov 1, 2013; No change\n- Mexico: December 2026 Apr 1, 2025; November 2026 Apr 1, 2025; No change\n- Philippines: December 2026 Apr 1, 2025; November 2026 Apr 1, 2025; No change\nDates for Filing (Table B):\n- All other countries: December 2026 Mar 15, 2026; November 2026 Mar 15, 2026; No change\n- China (mainland-born): December 2026 Jan 1, 2023; November 2026 Jan 1, 2023; No change\n- India: December 2026 Jan 15, 2015; November 2026 Jan 15, 2015; No change\n- Mexico: December 2026 Mar 15, 2026; November 2026 Mar 15, 2026; No change\n- Philippines: December 2026 Mar 15, 2026; November 2026 Mar 15, 2026; No change\nHow far ahead is Table B?\n- All other countries: Table B is 348 days (≈11.4 months) ahead of Table A.\n- China (mainland-born): Table B is 457 days (≈15.0 months) ahead of Table A.\n- India: Table B is 440 days (≈14.5 months) ahead of Table A.\n- Mexico: Table B is 348 days (≈11.4 months) ahead of Table A.\n- Philippines: Table B is 348 days (≈11.4 months) ahead of Table A.\nLast 6 and 12 months (Final Action Dates (Table A)):\n- All other countries: Last 6 bulletins (since June 2026): Current (C) → Apr 1, 2025. Advanced in 1, unchanged in 4, retrogressed in 1.\n- All other countries: Last 12 bulletins (since December 2025): Feb 1, 2024 → Apr 1, 2025, net +425 days (≈14.0 months). Advanced in 4, unchanged in 7, retrogressed in 1.\n- China (mainland-born): Last 6 bulletins (since June 2026): Sep 1, 2021 → Oct 1, 2021, net +30 days (≈1.0 months). Advanced in 1, unchanged in 5, retrogressed in 0.\n- China (mainland-born): Last 12 bulletins (since December 2025): Jun 1, 2021 → Oct 1, 2021, net +122 days (≈4.0 months). Advanced in 2, unchanged in 10, retrogressed in 0.\n- India: Last 6 bulletins (since June 2026): Sep 1, 2013 → Nov 1, 2013, net +61 days (≈2.0 months). Advanced in 1, unchanged in 4, retrogressed in 1.\n- India: Last 12 bulletins (since December 2025): May 15, 2013 → Nov 1, 2013, net +170 days (≈5.6 months). Advanced in 4, unchanged in 6, retrogressed in 2.\n- Mexico: Last 6 bulletins (since June 2026): Current (C) → Apr 1, 2025. Advanced in 1, unchanged in 4, retrogressed in 1.\n- Mexico: Last 12 bulletins (since December 2025): Feb 1, 2024 → Apr 1, 2025, net +425 days (≈14.0 months). Advanced in 4, unchanged in 7, retrogressed in 1.\n- Philippines: Last 6 bulletins (since June 2026): Current (C) → Apr 1, 2025. Advanced in 1, unchanged in 4, retrogressed in 1.\n- Philippines: Last 12 bulletins (since December 2025): Feb 1, 2024 → Apr 1, 2025, net +425 days (≈14.0 months). Advanced in 4, unchanged in 7, retrogressed in 1."
 }
