@@ -4269,6 +4269,311 @@
      "B": "01NOV12"
     }
    }
+  },
+  "2026-12": {
+   "released": "2026-11-27",
+   "cells": {
+    "EB-5 Rural|CHINA-mainland": {
+     "A": "C",
+     "B": "C"
+    },
+    "F4|MEXICO": {
+     "A": "22APR01",
+     "B": "30APR01"
+    },
+    "EB-3|PHILIPPINES": {
+     "A": "15AUG23",
+     "B": "01JAN24"
+    },
+    "F2A|PHILIPPINES": {
+     "A": "22NOV26",
+     "B": "C"
+    },
+    "EB-4 Religious Workers|PHILIPPINES": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "EB-5 Infrastructure|All Chargeability": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-3 Other Workers|All Chargeability": {
+     "A": "01JUN22",
+     "B": "01JUL22"
+    },
+    "EB-3|INDIA": {
+     "A": "22JAN14",
+     "B": "15JAN15"
+    },
+    "EB-4|All Chargeability": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "EB-3 Other Workers|INDIA": {
+     "A": "22JAN14",
+     "B": "15JAN15"
+    },
+    "EB-3 Other Workers|CHINA-mainland": {
+     "A": "01OCT19",
+     "B": "01OCT20"
+    },
+    "EB-4 Religious Workers|INDIA": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "EB-2|INDIA": {
+     "A": "01NOV13",
+     "B": "15JAN15"
+    },
+    "EB-5 High Unemployment|All Chargeability": {
+     "A": "C",
+     "B": "C"
+    },
+    "F2A|All Chargeability": {
+     "A": "22NOV26",
+     "B": "C"
+    },
+    "F4|CHINA-mainland": {
+     "A": "22OCT12",
+     "B": "01NOV12"
+    },
+    "F2A|MEXICO": {
+     "A": "22MAY26",
+     "B": "C"
+    },
+    "EB-5 Rural|MEXICO": {
+     "A": "C",
+     "B": "C"
+    },
+    "F3|CHINA-mainland": {
+     "A": "22OCT15",
+     "B": "01NOV15"
+    },
+    "EB-5 Rural|All Chargeability": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-5 Rural|INDIA": {
+     "A": "C",
+     "B": "C"
+    },
+    "F1|MEXICO": {
+     "A": "22SEP08",
+     "B": "01DEC08"
+    },
+    "EB-1|INDIA": {
+     "A": "01FEB23",
+     "B": "01JUL24"
+    },
+    "EB-5 Unreserved|MEXICO": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-1|PHILIPPINES": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-4|INDIA": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "EB-1|MEXICO": {
+     "A": "C",
+     "B": "C"
+    },
+    "F1|PHILIPPINES": {
+     "A": "01NOV13",
+     "B": "22APR15"
+    },
+    "EB-5 Rural|PHILIPPINES": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-5 High Unemployment|INDIA": {
+     "A": "C",
+     "B": "C"
+    },
+    "F3|INDIA": {
+     "A": "22OCT15",
+     "B": "01NOV15"
+    },
+    "EB-3|MEXICO": {
+     "A": "15JUN24",
+     "B": "01AUG24"
+    },
+    "EB-3 Other Workers|MEXICO": {
+     "A": "01JUN22",
+     "B": "01JUL22"
+    },
+    "EB-3 Other Workers|PHILIPPINES": {
+     "A": "01JAN22",
+     "B": "01JUN22"
+    },
+    "F2B|CHINA-mainland": {
+     "A": "22AUG20",
+     "B": "01SEP20"
+    },
+    "EB-2|MEXICO": {
+     "A": "01APR25",
+     "B": "15MAR26"
+    },
+    "EB-5 Infrastructure|INDIA": {
+     "A": "C",
+     "B": "C"
+    },
+    "F3|All Chargeability": {
+     "A": "22OCT15",
+     "B": "01NOV15"
+    },
+    "EB-5 High Unemployment|CHINA-mainland": {
+     "A": "C",
+     "B": "C"
+    },
+    "F2A|CHINA-mainland": {
+     "A": "22NOV26",
+     "B": "C"
+    },
+    "F1|All Chargeability": {
+     "A": "22JAN21",
+     "B": "01FEB21"
+    },
+    "F4|INDIA": {
+     "A": "15FEB07",
+     "B": "15AUG07"
+    },
+    "F4|All Chargeability": {
+     "A": "22OCT12",
+     "B": "01NOV12"
+    },
+    "EB-5 High Unemployment|MEXICO": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-4 Religious Workers|CHINA-mainland": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "F1|CHINA-mainland": {
+     "A": "22JAN21",
+     "B": "01FEB21"
+    },
+    "EB-2|All Chargeability": {
+     "A": "01APR25",
+     "B": "15MAR26"
+    },
+    "EB-5 High Unemployment|PHILIPPINES": {
+     "A": "C",
+     "B": "C"
+    },
+    "F2B|PHILIPPINES": {
+     "A": "01OCT13",
+     "B": "01OCT14"
+    },
+    "EB-5 Infrastructure|MEXICO": {
+     "A": "C",
+     "B": "C"
+    },
+    "F3|PHILIPPINES": {
+     "A": "01AUG06",
+     "B": "22OCT06"
+    },
+    "F4|PHILIPPINES": {
+     "A": "15MAY09",
+     "B": "15NOV09"
+    },
+    "F1|INDIA": {
+     "A": "22JAN21",
+     "B": "01FEB21"
+    },
+    "EB-5 Unreserved|All Chargeability": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-4|MEXICO": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "F2B|MEXICO": {
+     "A": "15MAY10",
+     "B": "22MAR11"
+    },
+    "EB-3|CHINA-mainland": {
+     "A": "22JAN22",
+     "B": "01APR24"
+    },
+    "EB-2|PHILIPPINES": {
+     "A": "01APR25",
+     "B": "15MAR26"
+    },
+    "EB-4|CHINA-mainland": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "EB-4 Religious Workers|MEXICO": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "EB-4 Religious Workers|All Chargeability": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "EB-3|All Chargeability": {
+     "A": "15JUN24",
+     "B": "01AUG24"
+    },
+    "EB-5 Infrastructure|PHILIPPINES": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-1|CHINA-mainland": {
+     "A": "01AUG23",
+     "B": "01JUL24"
+    },
+    "EB-5 Unreserved|INDIA": {
+     "A": "01DEC23",
+     "B": "01MAY24"
+    },
+    "EB-1|All Chargeability": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-5 Unreserved|PHILIPPINES": {
+     "A": "C",
+     "B": "C"
+    },
+    "EB-2|CHINA-mainland": {
+     "A": "01OCT21",
+     "B": "01JAN23"
+    },
+    "F2B|INDIA": {
+     "A": "22AUG20",
+     "B": "01SEP20"
+    },
+    "F2A|INDIA": {
+     "A": "22NOV26",
+     "B": "C"
+    },
+    "F2B|All Chargeability": {
+     "A": "22AUG20",
+     "B": "01SEP20"
+    },
+    "EB-5 Unreserved|CHINA-mainland": {
+     "A": "01JAN17",
+     "B": "01MAR21"
+    },
+    "EB-4|PHILIPPINES": {
+     "A": "15DEC22",
+     "B": "01JAN25"
+    },
+    "F3|MEXICO": {
+     "A": "15JUL02",
+     "B": "01DEC02"
+    },
+    "EB-5 Infrastructure|CHINA-mainland": {
+     "A": "C",
+     "B": "C"
+    }
+   }
   }
  }
 }
