@@ -1,5 +1,5 @@
 {
- "facts_hash": "c8d2faaed8437b27",
+ "facts_hash": "2253ad0e4c623aef",
  "written": "2026-12-23",
  "model": "claude-sonnet-5-5",
  "attempts": 1,
@@ -10,55 +10,51 @@
  "draft": {
   "summary": [
    "In the January 2027 Visa Bulletin, F2A Final Action Dates (Table A) advanced for 5 of 5 chargeability areas.",
-   "All other countries, China (mainland-born), India and the Philippines each moved from Nov 22, 2026 to Dec 22, 2026, which is 30 days.",
-   "Mexico moved 31 days, from May 22, 2026 to Jun 22, 2026, the biggest move this month.",
-   "Dates for Filing (Table B) stayed Current (C) for every listed area."
+   "Mexico had the biggest move, up 31 days (≈1.0 months) to Jun 22, 2026. All other countries, China (mainland-born), India and the Philippines each advanced 30 days (≈1.0 months) to Dec 22, 2026.",
+   "The Dates for Filing (Table B) stayed Current (C) for every F2A area listed. USCIS says family-sponsored applicants use Table B for Form I-485 this month."
   ],
   "sections": [
    {
-    "heading": "F2A Final Action Dates advanced in all five areas",
+    "heading": "F2A Final Action Dates advanced in all five areas listed",
     "paragraphs": [
-     "The F2A category covers spouses and children (unmarried, under 21) of lawful permanent residents. In the January 2027 bulletin, released Dec 22, 2026, the Final Action Date (Table A) moved forward for 5 of 5 chargeability areas. A chargeability area is the country a person is generally counted under for visa limits.",
-     "All other countries, China (mainland-born), India and the Philippines each advanced 30 days, from Nov 22, 2026 in the December 2026 bulletin to Dec 22, 2026. Mexico advanced 31 days, from May 22, 2026 to Jun 22, 2026. Mexico had the biggest move this month.",
-     "If your F2A priority date is on or before the cutoff for your country, your date is current on Table A. Mexico's cutoff is Jun 22, 2026. The other four areas listed are at Dec 22, 2026."
+     "The F2A Final Action Date (Table A) moved forward for 5 of 5 chargeability areas in the January 2027 bulletin. The Final Action Date is the cutoff that generally shows when a green card may be approved.",
+     "All other countries, China (mainland-born), India and the Philippines each moved from Nov 22, 2026 to Dec 22, 2026, an advance of 30 days (≈1.0 months). Mexico moved from May 22, 2026 to Jun 22, 2026, an advance of 31 days (≈1.0 months). Mexico's move was the largest this month, and its date is still behind the others."
     ]
    },
    {
-    "heading": "Dates for Filing stayed Current (C) in January 2027",
+    "heading": "F2A Dates for Filing are Current and USCIS accepts Table B",
     "paragraphs": [
-     "On the Dates for Filing chart (Table B), F2A is Current (C) for All other countries, China (mainland-born), India, Mexico and the Philippines. Each of these was also Current (C) in December 2026, so there was no change. \"C\" means no cutoff date applies on that chart.",
-     "Table B is ahead of Table A for every area. For All other countries, China (mainland-born), India and the Philippines, Table B is current while Table A is Dec 22, 2026. For Mexico, Table B is current while Table A is Jun 22, 2026.",
-     "USCIS decides each month whether family-sponsored applicants use Table A or Table B to file Form I-485. Check the USCIS filing charts page for January 2027. If USCIS accepts Table B, you may be able to file even if your priority date is not yet current on Table A. Other eligibility requirements still apply."
+     "For January 2027, USCIS says family-sponsored applicants use the Dates for Filing chart (Table B) for Form I-485. For F2A, Table B is Current (C) for All other countries, China (mainland-born), India, Mexico and the Philippines. That is unchanged from December 2026.",
+     "\"Current\" means no cutoff date applies in that chart. Table B is therefore ahead of Table A in every F2A row. Table A is Dec 22, 2026 for All other countries, China (mainland-born), India and the Philippines. It is Jun 22, 2026 for Mexico. If you are an F2A applicant, you may be able to file your adjustment of status application this month. Other eligibility requirements still apply."
     ]
    },
    {
-    "heading": "The 6- and 12-month record for Final Action Dates",
+    "heading": "F2A Final Action Dates over the last 6 and 12 bulletins",
     "paragraphs": [
-     "This history covers Table A only. For All other countries, China (mainland-born), India and the Philippines, the last 6 bulletins (since July 2026) took the date from Jan 1, 2025 to Dec 22, 2026, a net gain of 720 days (≈23.7 months). It advanced in 6 of those bulletins, with none unchanged and none retrogressed.",
-     "Over the last 12 bulletins (since January 2026), those same four areas went from Feb 1, 2024 to Dec 22, 2026, a net gain of 1055 days (≈34.7 months). The date advanced in 8 bulletins, was unchanged in 4 and retrogressed in 0.",
-     "Mexico's Table A date went from Jan 1, 2024 to Jun 22, 2026 over the last 6 bulletins, a net gain of 903 days (≈29.7 months). It advanced in 6, with none unchanged and none retrogressed. Over the last 12 bulletins it went from Feb 1, 2023 to Jun 22, 2026, a net gain of 1237 days (≈40.6 months). It advanced in 8, was unchanged in 4 and retrogressed in 0."
+     "For All other countries, China (mainland-born), India and the Philippines, the F2A Final Action Date went from Jan 1, 2025 to Dec 22, 2026 over the last 6 bulletins (since July 2026). That is a net gain of 720 days (≈23.7 months). It advanced in 6 of those bulletins, with none unchanged and none retrogressed. Over the last 12 bulletins (since January 2026), the date went from Feb 1, 2024 to Dec 22, 2026, a net gain of 1055 days (≈34.7 months). It advanced in 8, stayed unchanged in 4 and retrogressed in 0.",
+     "Mexico's F2A Final Action Date went from Jan 1, 2024 to Jun 22, 2026 over the last 6 bulletins, a net gain of 903 days (≈29.7 months). It advanced in all 6. Over the last 12 bulletins, it went from Feb 1, 2023 to Jun 22, 2026, a net gain of 1237 days (≈40.6 months). It advanced in 8, stayed unchanged in 4 and retrogressed in 0."
     ]
    }
   ],
   "faq": [
    {
     "q": "What is the F2A Final Action Date in the January 2027 Visa Bulletin?",
-    "a": "For All other countries, China (mainland-born), India and the Philippines, the F2A Final Action Date is Dec 22, 2026. For Mexico, it is Jun 22, 2026. All five areas advanced from December 2026: 30 days for the first four and 31 days for Mexico."
+    "a": "It is Dec 22, 2026 for All other countries, China (mainland-born), India and the Philippines. For Mexico it is Jun 22, 2026. Each date advanced from December 2026: by 30 days for the first four areas and by 31 days for Mexico."
    },
    {
-    "q": "Did F2A move forward in January 2027?",
-    "a": "Yes, on the Final Action Dates chart (Table A). It advanced for 5 of 5 chargeability areas. Mexico moved 31 days, from May 22, 2026 to Jun 22, 2026. The other four areas moved 30 days, from Nov 22, 2026 to Dec 22, 2026."
+    "q": "Which chart does USCIS accept for F2A Form I-485 in January 2027?",
+    "a": "USCIS says family-sponsored applicants use the Dates for Filing chart (Table B) this month. F2A is Current (C) there for all five areas listed. You may be able to file, but other eligibility requirements still apply."
    },
    {
-    "q": "What is the F2A Dates for Filing chart in January 2027?",
-    "a": "F2A Dates for Filing (Table B) is Current (C) for All other countries, China (mainland-born), India, Mexico and the Philippines. It was also Current (C) in December 2026, so there was no change. Check the USCIS filing charts page to see which chart applies for Form I-485."
+    "q": "How far ahead is the F2A Dates for Filing chart of the Final Action Dates?",
+    "a": "Table B is Current (C), so it is ahead of Table A in every F2A row. Table A is Dec 22, 2026 for All other countries, China (mainland-born), India and the Philippines. It is Jun 22, 2026 for Mexico."
    },
    {
-    "q": "Which chart do I use to file an I-485 for F2A in January 2027?",
-    "a": "Check the USCIS filing charts page. It states whether family-sponsored applicants use Final Action Dates (Table A) or Dates for Filing (Table B) this month. If USCIS accepts Table B, you may be able to file. Other eligibility requirements still apply."
+    "q": "Did F2A retrogress in the last 12 bulletins?",
+    "a": "No. For every F2A area listed, the Final Action Date retrogressed in 0 of the last 12 bulletins (since January 2026). It advanced in 8 and stayed unchanged in 4. This history covers Table A only."
    }
   ],
-  "meta_description": "F2A January 2027 Visa Bulletin: Final Action Dates advanced in 5 of 5 areas, Mexico to Jun 22, 2026 and the rest to Dec 22, 2026."
+  "meta_description": "F2A January 2027 Visa Bulletin: Final Action Dates advanced 30–31 days for 5 of 5 areas; Mexico moved to Jun 22, 2026. Table B stays Current."
  },
- "facts": "Language: en\nBulletin: January 2027 Visa Bulletin, released Dec 22, 2026\nPrevious bulletin: December 2026\nCategory group: F2A\n\nWhich chart USCIS accepts for I-485 this month: Check the USCIS filing charts page to see whether family-sponsored applicants must use the Final Action Dates chart (Table A) or the Dates for Filing chart (Table B) to file Form I-485 in January 2027.\n\n== F2A Spouses and Children of Permanent Residents (F2A) ==\nSummary: In the January 2027 Visa Bulletin, F2A Final Action Dates advanced for 5 of 5 chargeability areas.\nSummary: The biggest move: Mexico, up 31 days (≈1.0 months) to Jun 22, 2026.\nFinal Action Dates (Table A):\n- All other countries: January 2027 Dec 22, 2026; December 2026 Nov 22, 2026; Advanced 30 days (≈1.0 months)\n- China (mainland-born): January 2027 Dec 22, 2026; December 2026 Nov 22, 2026; Advanced 30 days (≈1.0 months)\n- India: January 2027 Dec 22, 2026; December 2026 Nov 22, 2026; Advanced 30 days (≈1.0 months)\n- Mexico: January 2027 Jun 22, 2026; December 2026 May 22, 2026; Advanced 31 days (≈1.0 months)\n- Philippines: January 2027 Dec 22, 2026; December 2026 Nov 22, 2026; Advanced 30 days (≈1.0 months)\nDates for Filing (Table B):\n- All other countries: January 2027 Current (C); December 2026 Current (C); No change\n- China (mainland-born): January 2027 Current (C); December 2026 Current (C); No change\n- India: January 2027 Current (C); December 2026 Current (C); No change\n- Mexico: January 2027 Current (C); December 2026 Current (C); No change\n- Philippines: January 2027 Current (C); December 2026 Current (C); No change\nHow far ahead is Table B?\n- All other countries: Table B is current while Table A is Dec 22, 2026.\n- China (mainland-born): Table B is current while Table A is Dec 22, 2026.\n- India: Table B is current while Table A is Dec 22, 2026.\n- Mexico: Table B is current while Table A is Jun 22, 2026.\n- Philippines: Table B is current while Table A is Dec 22, 2026.\nLast 6 and 12 months (Final Action Dates (Table A)):\n- All other countries: Last 6 bulletins (since July 2026): Jan 1, 2025 → Dec 22, 2026, net +720 days (≈23.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- All other countries: Last 12 bulletins (since January 2026): Feb 1, 2024 → Dec 22, 2026, net +1055 days (≈34.7 months). Advanced in 8, unchanged in 4, retrogressed in 0.\n- China (mainland-born): Last 6 bulletins (since July 2026): Jan 1, 2025 → Dec 22, 2026, net +720 days (≈23.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- China (mainland-born): Last 12 bulletins (since January 2026): Feb 1, 2024 → Dec 22, 2026, net +1055 days (≈34.7 months). Advanced in 8, unchanged in 4, retrogressed in 0.\n- India: Last 6 bulletins (since July 2026): Jan 1, 2025 → Dec 22, 2026, net +720 days (≈23.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- India: Last 12 bulletins (since January 2026): Feb 1, 2024 → Dec 22, 2026, net +1055 days (≈34.7 months). Advanced in 8, unchanged in 4, retrogressed in 0.\n- Mexico: Last 6 bulletins (since July 2026): Jan 1, 2024 → Jun 22, 2026, net +903 days (≈29.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- Mexico: Last 12 bulletins (since January 2026): Feb 1, 2023 → Jun 22, 2026, net +1237 days (≈40.6 months). Advanced in 8, unchanged in 4, retrogressed in 0.\n- Philippines: Last 6 bulletins (since July 2026): Jan 1, 2025 → Dec 22, 2026, net +720 days (≈23.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- Philippines: Last 12 bulletins (since January 2026): Feb 1, 2024 → Dec 22, 2026, net +1055 days (≈34.7 months). Advanced in 8, unchanged in 4, retrogressed in 0."
+ "facts": "Language: en\nBulletin: January 2027 Visa Bulletin, released Dec 22, 2026\nPrevious bulletin: December 2026\nCategory group: F2A\n\nWhich chart USCIS accepts for I-485 this month: For January 2027, USCIS says family-sponsored applicants must use the Dates for Filing chart (Table B) to file Form I-485. If your priority date is earlier than the Table B date for your category and country, you may be able to file your adjustment of status application this month (other eligibility requirements still apply).\n\n== F2A Spouses and Children of Permanent Residents (F2A) ==\nSummary: In the January 2027 Visa Bulletin, F2A Final Action Dates advanced for 5 of 5 chargeability areas.\nSummary: The biggest move: Mexico, up 31 days (≈1.0 months) to Jun 22, 2026.\nFinal Action Dates (Table A):\n- All other countries: January 2027 Dec 22, 2026; December 2026 Nov 22, 2026; Advanced 30 days (≈1.0 months)\n- China (mainland-born): January 2027 Dec 22, 2026; December 2026 Nov 22, 2026; Advanced 30 days (≈1.0 months)\n- India: January 2027 Dec 22, 2026; December 2026 Nov 22, 2026; Advanced 30 days (≈1.0 months)\n- Mexico: January 2027 Jun 22, 2026; December 2026 May 22, 2026; Advanced 31 days (≈1.0 months)\n- Philippines: January 2027 Dec 22, 2026; December 2026 Nov 22, 2026; Advanced 30 days (≈1.0 months)\nDates for Filing (Table B):\n- All other countries: January 2027 Current (C); December 2026 Current (C); No change\n- China (mainland-born): January 2027 Current (C); December 2026 Current (C); No change\n- India: January 2027 Current (C); December 2026 Current (C); No change\n- Mexico: January 2027 Current (C); December 2026 Current (C); No change\n- Philippines: January 2027 Current (C); December 2026 Current (C); No change\nHow far ahead is Table B?\n- All other countries: Table B is current while Table A is Dec 22, 2026.\n- China (mainland-born): Table B is current while Table A is Dec 22, 2026.\n- India: Table B is current while Table A is Dec 22, 2026.\n- Mexico: Table B is current while Table A is Jun 22, 2026.\n- Philippines: Table B is current while Table A is Dec 22, 2026.\nLast 6 and 12 months (Final Action Dates (Table A)):\n- All other countries: Last 6 bulletins (since July 2026): Jan 1, 2025 → Dec 22, 2026, net +720 days (≈23.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- All other countries: Last 12 bulletins (since January 2026): Feb 1, 2024 → Dec 22, 2026, net +1055 days (≈34.7 months). Advanced in 8, unchanged in 4, retrogressed in 0.\n- China (mainland-born): Last 6 bulletins (since July 2026): Jan 1, 2025 → Dec 22, 2026, net +720 days (≈23.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- China (mainland-born): Last 12 bulletins (since January 2026): Feb 1, 2024 → Dec 22, 2026, net +1055 days (≈34.7 months). Advanced in 8, unchanged in 4, retrogressed in 0.\n- India: Last 6 bulletins (since July 2026): Jan 1, 2025 → Dec 22, 2026, net +720 days (≈23.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- India: Last 12 bulletins (since January 2026): Feb 1, 2024 → Dec 22, 2026, net +1055 days (≈34.7 months). Advanced in 8, unchanged in 4, retrogressed in 0.\n- Mexico: Last 6 bulletins (since July 2026): Jan 1, 2024 → Jun 22, 2026, net +903 days (≈29.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- Mexico: Last 12 bulletins (since January 2026): Feb 1, 2023 → Jun 22, 2026, net +1237 days (≈40.6 months). Advanced in 8, unchanged in 4, retrogressed in 0.\n- Philippines: Last 6 bulletins (since July 2026): Jan 1, 2025 → Dec 22, 2026, net +720 days (≈23.7 months). Advanced in 6, unchanged in 0, retrogressed in 0.\n- Philippines: Last 12 bulletins (since January 2026): Feb 1, 2024 → Dec 22, 2026, net +1055 days (≈34.7 months). Advanced in 8, unchanged in 4, retrogressed in 0."
 }
