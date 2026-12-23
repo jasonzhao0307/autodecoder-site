@@ -1,0 +1,63 @@
+{
+ "facts_hash": "282c9c5f03faead5",
+ "written": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "attempts": 1,
+ "review": {
+  "approved": true,
+  "issues": []
+ },
+ "draft": {
+  "summary": [
+   "En el Boletín de Visas de enero de 2027, las fechas de acción final de EB-1 (Tabla A) avanzaron en 2 de 5 países y no cambiaron en 3.",
+   "India tuvo el mayor avance: 120 días (≈3.9 meses), hasta el 1 de junio de 2023. China continental avanzó 61 días (≈2.0 meses), hasta el 1 de octubre de 2023.",
+   "EB-1 sigue al día (C) para Resto del mundo, México y Filipinas. En la Tabla B (fechas de presentación), ningún país cambió."
+  ],
+  "sections": [
+   {
+    "heading": "Tabla A de EB-1 en enero de 2027: avanzan India y China continental",
+    "paragraphs": [
+     "En la Tabla A (fechas de acción final) del Boletín de Visas de enero de 2027, India pasó del 1 de febrero de 2023 al 1 de junio de 2023. Es un avance de 120 días (≈3.9 meses) y el mayor de la categoría este mes.",
+     "China continental pasó del 1 de agosto de 2023 al 1 de octubre de 2023, un avance de 61 días (≈2.0 meses).",
+     "Resto del mundo, México y Filipinas siguen al día (C), igual que en diciembre de 2026. Al día (C) significa que no hay espera para esa categoría y país."
+    ]
+   },
+   {
+    "heading": "Tabla B de EB-1: sin cambios y por delante de la Tabla A",
+    "paragraphs": [
+     "En la Tabla B (fechas de presentación), China continental e India se mantienen en el 1 de julio de 2024, la misma fecha de diciembre de 2026. Resto del mundo, México y Filipinas siguen al día (C) en la Tabla B.",
+     "La Tabla B va por delante de la Tabla A: 274 días (≈9.0 meses) para China continental y 396 días (≈13.0 meses) para India. Esto significa que las fechas de la Tabla B son más tardías que las de la Tabla A.",
+     "Consulte la página de USCIS para saber si en enero de 2027 los solicitantes por empleo deben usar la Tabla A (fechas de acción final) o la Tabla B (fechas de presentación) para presentar el formulario I-485. Si USCIS indica la Tabla B, es posible que pueda presentar el I-485 si su fecha de prioridad es anterior a la fecha de su país, pero otras condiciones de elegibilidad siguen aplicando."
+    ]
+   },
+   {
+    "heading": "Historial de 6 y 12 boletines de la Tabla A de EB-1",
+    "paragraphs": [
+     "China continental: en los últimos 6 boletines (desde julio de 2026) pasó del 1 de junio de 2023 al 1 de octubre de 2023, un avance neto de 122 días (≈4.0 meses), con 3 avances y 3 boletines sin cambio. En los últimos 12 boletines (desde enero de 2026) pasó del 1 de febrero de 2023 al 1 de octubre de 2023, un avance neto de 242 días (≈8.0 meses), con 6 avances, 6 sin cambio y ningún retroceso.",
+     "India: en los últimos 6 boletines pasó del 15 de octubre de 2022 al 1 de junio de 2023, un avance neto de 229 días (≈7.5 meses), con 2 avances y 4 boletines sin cambio. En los últimos 12 boletines pasó del 1 de febrero de 2023 al 1 de junio de 2023, un avance neto de 120 días (≈3.9 meses), con 4 avances, 6 sin cambio y 2 retrocesos.",
+     "Resto del mundo, México y Filipinas estuvieron al día (C) y sin cambio en los últimos 6 y en los últimos 12 boletines."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "¿Cuál es la fecha de acción final de EB-1 para India en enero de 2027?",
+    "a": "Es el 1 de junio de 2023 en la Tabla A (fechas de acción final). En diciembre de 2026 era el 1 de febrero de 2023, así que avanzó 120 días (≈3.9 meses). Es el mayor avance de EB-1 este mes."
+   },
+   {
+    "q": "¿Cuál es la fecha de EB-1 para China continental en enero de 2027?",
+    "a": "Es el 1 de octubre de 2023 en la Tabla A (fechas de acción final). En diciembre de 2026 era el 1 de agosto de 2023, por lo que avanzó 61 días (≈2.0 meses). En la Tabla B (fechas de presentación) sigue en el 1 de julio de 2024."
+   },
+   {
+    "q": "¿EB-1 sigue al día para Resto del mundo, México y Filipinas?",
+    "a": "Sí. En enero de 2027, EB-1 está al día (C) para Resto del mundo, México y Filipinas, tanto en la Tabla A como en la Tabla B. No cambió respecto a diciembre de 2026."
+   },
+   {
+    "q": "¿Debo usar la Tabla A o la Tabla B para el I-485 en enero de 2027?",
+    "a": "Consulte la página de USCIS, que indica qué tabla aplica a los solicitantes por empleo en enero de 2027. Si indica la Tabla B, es posible que pueda presentar el I-485 si su fecha de prioridad es anterior a la fecha de su país. Otras condiciones siguen aplicando."
+   }
+  ],
+  "meta_description": "EB-1 en el Boletín de Visas de enero de 2027: India avanzó 120 días hasta el 1 de junio de 2023 y China continental 61 días en la Tabla A."
+ },
+ "facts": "Language: es\nBulletin: enero de 2027 Visa Bulletin, released 22 de diciembre de 2026\nPrevious bulletin: diciembre de 2026\nCategory group: EB-1\n\nWhich chart USCIS accepts for I-485 this month: Consulte la página de USCIS para saber si en enero de 2027 los solicitantes por empleo deben usar la Tabla A (fechas de acción final) o la Tabla B (fechas de presentación) para presentar el formulario I-485.\n\n== EB-1 Trabajadores Prioritarios (EB-1) ==\nSummary: En el Boletín de Visas de enero de 2027, las fechas de acción final de EB-1 avanzaron en 2 de 5 países y no cambiaron en 3.\nSummary: El mayor avance: India, 120 días (≈3.9 meses), hasta el 1 de junio de 2023.\nSummary: EB-1 está al día (sin espera) para Resto del mundo, México y Filipinas.\nFechas de acción final (Tabla A):\n- Resto del mundo: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n- China continental: enero de 2027 1 de octubre de 2023; diciembre de 2026 1 de agosto de 2023; Avanzó 61 días (≈2.0 meses)\n- India: enero de 2027 1 de junio de 2023; diciembre de 2026 1 de febrero de 2023; Avanzó 120 días (≈3.9 meses)\n- México: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n- Filipinas: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\nFechas de presentación (Tabla B):\n- Resto del mundo: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n- China continental: enero de 2027 1 de julio de 2024; diciembre de 2026 1 de julio de 2024; Sin cambio\n- India: enero de 2027 1 de julio de 2024; diciembre de 2026 1 de julio de 2024; Sin cambio\n- México: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n- Filipinas: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n¿Cuánto adelanta la Tabla B?\n- China continental: la Tabla B va 274 días (≈9.0 meses) por delante de la Tabla A.\n- India: la Tabla B va 396 días (≈13.0 meses) por delante de la Tabla A.\nÚltimos 6 y 12 meses (Fechas de acción final (Tabla A)):\n- Resto del mundo: Últimos 6 boletines (desde julio de 2026): Al día (C) → Al día (C). Avanzó en 0, sin cambio en 6, retrocedió en 0.\n- Resto del mundo: Últimos 12 boletines (desde enero de 2026): Al día (C) → Al día (C). Avanzó en 0, sin cambio en 12, retrocedió en 0.\n- China continental: Últimos 6 boletines (desde julio de 2026): 1 de junio de 2023 → 1 de octubre de 2023, neto +122 días (≈4.0 meses). Avanzó en 3, sin cambio en 3, retrocedió en 0.\n- China continental: Últimos 12 boletines (desde enero de 2026): 1 de febrero de 2023 → 1 de octubre de 2023, neto +242 días (≈8.0 meses). Avanzó en 6, sin cambio en 6, retrocedió en 0.\n- India: Últimos 6 boletines (desde julio de 2026): 15 de octubre de 2022 → 1 de junio de 2023, neto +229 días (≈7.5 meses). Avanzó en 2, sin cambio en 4, retrocedió en 0.\n- India: Últimos 12 boletines (desde enero de 2026): 1 de febrero de 2023 → 1 de junio de 2023, neto +120 días (≈3.9 meses). Avanzó en 4, sin cambio en 6, retrocedió en 2.\n- México: Últimos 6 boletines (desde julio de 2026): Al día (C) → Al día (C). Avanzó en 0, sin cambio en 6, retrocedió en 0.\n- México: Últimos 12 boletines (desde enero de 2026): Al día (C) → Al día (C). Avanzó en 0, sin cambio en 12, retrocedió en 0.\n- Filipinas: Últimos 6 boletines (desde julio de 2026): Al día (C) → Al día (C). Avanzó en 0, sin cambio en 6, retrocedió en 0.\n- Filipinas: Últimos 12 boletines (desde enero de 2026): Al día (C) → Al día (C). Avanzó en 0, sin cambio en 12, retrocedió en 0."
+}

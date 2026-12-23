@@ -1,0 +1,62 @@
+{
+ "facts_hash": "9f4adfc22000eba1",
+ "written": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "attempts": 1,
+ "review": {
+  "approved": true,
+  "issues": []
+ },
+ "draft": {
+  "summary": [
+   "En el Boletín de Visas de enero de 2027, las fechas de acción final (Tabla A) de F2A avanzaron en 5 de 5 países.",
+   "México tuvo el mayor avance: 31 días (≈1.0 meses), hasta el 22 de junio de 2026.",
+   "Resto del mundo, China continental, India y Filipinas avanzaron 30 días (≈1.0 meses), hasta el 22 de diciembre de 2026.",
+   "La Tabla B (fechas de presentación) sigue al día (C) en los cinco países, sin cambio."
+  ],
+  "sections": [
+   {
+    "heading": "La Tabla A de F2A avanzó en los cinco países en enero de 2027",
+    "paragraphs": [
+     "F2A corresponde a cónyuges e hijos de residentes permanentes. En la Tabla A (fechas de acción final) del Boletín de Visas de enero de 2027, Resto del mundo, China continental, India y Filipinas pasaron del 22 de noviembre de 2026 al 22 de diciembre de 2026. Eso es un avance de 30 días (≈1.0 meses) en cada uno.",
+     "México pasó del 22 de mayo de 2026 al 22 de junio de 2026, un avance de 31 días (≈1.0 meses). Es el mayor avance del mes en F2A. La fecha de México sigue por detrás de la de los otros cuatro países: 22 de junio de 2026 frente a 22 de diciembre de 2026."
+    ]
+   },
+   {
+    "heading": "La Tabla B de F2A sigue al día (C) y está por delante de la Tabla A",
+    "paragraphs": [
+     "En la Tabla B (fechas de presentación), F2A figura como «Al día (C)» en Resto del mundo, China continental, India, México y Filipinas. No hubo cambio frente al Boletín de Visas de diciembre de 2026, cuando también estaba al día. «C» significa que no hay una fecha límite: no se exige una fecha de prioridad específica.",
+     "Por eso la Tabla B está por delante de la Tabla A en los cinco países. Para México, la Tabla A es el 22 de junio de 2026. Para los otros cuatro países, es el 22 de diciembre de 2026.",
+     "Consulte la página de USCIS para saber si en enero de 2027 los solicitantes familiares deben usar la Tabla A (fechas de acción final) o la Tabla B (fechas de presentación) para el formulario I-485. Si USCIS acepta la Tabla B, es posible que usted pueda presentar el I-485, pero otras condiciones de elegibilidad siguen aplicando."
+    ]
+   },
+   {
+    "heading": "Qué muestran los últimos 6 y 12 boletines en la Tabla A de F2A",
+    "paragraphs": [
+     "Este historial cubre solo la Tabla A (fechas de acción final). Para Resto del mundo, China continental, India y Filipinas, en los últimos 6 boletines (desde julio de 2026) la fecha pasó del 1 de enero de 2025 al 22 de diciembre de 2026, un neto de +720 días (≈23.7 meses). Avanzó en 6, sin cambio en 0 y retrocedió en 0. En los últimos 12 boletines (desde enero de 2026) pasó del 1 de febrero de 2024 al 22 de diciembre de 2026, un neto de +1055 días (≈34.7 meses). Avanzó en 8, sin cambio en 4 y retrocedió en 0.",
+     "Para México, en los últimos 6 boletines (desde julio de 2026) la fecha pasó del 1 de enero de 2024 al 22 de junio de 2026, un neto de +903 días (≈29.7 meses). Avanzó en 6, sin cambio en 0 y retrocedió en 0. En los últimos 12 boletines (desde enero de 2026) pasó del 1 de febrero de 2023 al 22 de junio de 2026, un neto de +1237 días (≈40.6 meses). Avanzó en 8, sin cambio en 4 y retrocedió en 0."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "¿Cuál es la fecha de acción final de F2A en enero de 2027?",
+    "a": "Para Resto del mundo, China continental, India y Filipinas, la Tabla A (fechas de acción final) de F2A es el 22 de diciembre de 2026. Para México es el 22 de junio de 2026. En los cinco países la fecha avanzó respecto al Boletín de Visas de diciembre de 2026."
+   },
+   {
+    "q": "¿Cuánto avanzó F2A en el Boletín de Visas de enero de 2027?",
+    "a": "México avanzó 31 días (≈1.0 meses), del 22 de mayo de 2026 al 22 de junio de 2026. Resto del mundo, China continental, India y Filipinas avanzaron 30 días (≈1.0 meses), del 22 de noviembre de 2026 al 22 de diciembre de 2026."
+   },
+   {
+    "q": "¿Qué significa que la Tabla B de F2A esté al día (C)?",
+    "a": "«C» significa que no hay una fecha límite en la Tabla B (fechas de presentación) para esa categoría y país. En enero de 2027, F2A figura al día en los cinco países, sin cambio frente a diciembre de 2026. Esto está por delante de la Tabla A."
+   },
+   {
+    "q": "¿Qué tabla corresponde al formulario I-485 de F2A en enero de 2027?",
+    "a": "Consulte la página de USCIS: allí se indica si los solicitantes familiares deben usar la Tabla A o la Tabla B en enero de 2027. Si se acepta la Tabla B, es posible que usted pueda presentar el I-485, pero otras condiciones de elegibilidad siguen aplicando."
+   }
+  ],
+  "meta_description": "F2A en el Boletín de Visas de enero de 2027: la Tabla A avanzó en 5 de 5 países y la Tabla B sigue al día (C)."
+ },
+ "facts": "Language: es\nBulletin: enero de 2027 Visa Bulletin, released 22 de diciembre de 2026\nPrevious bulletin: diciembre de 2026\nCategory group: F2A\n\nWhich chart USCIS accepts for I-485 this month: Consulte la página de USCIS para saber si en enero de 2027 los solicitantes familiares deben usar la Tabla A (fechas de acción final) o la Tabla B (fechas de presentación) para presentar el formulario I-485.\n\n== F2A Cónyuges e Hijos de Residentes Permanentes (F2A) ==\nSummary: En el Boletín de Visas de enero de 2027, las fechas de acción final de F2A avanzaron en 5 de 5 países.\nSummary: El mayor avance: México, 31 días (≈1.0 meses), hasta el 22 de junio de 2026.\nFechas de acción final (Tabla A):\n- Resto del mundo: enero de 2027 22 de diciembre de 2026; diciembre de 2026 22 de noviembre de 2026; Avanzó 30 días (≈1.0 meses)\n- China continental: enero de 2027 22 de diciembre de 2026; diciembre de 2026 22 de noviembre de 2026; Avanzó 30 días (≈1.0 meses)\n- India: enero de 2027 22 de diciembre de 2026; diciembre de 2026 22 de noviembre de 2026; Avanzó 30 días (≈1.0 meses)\n- México: enero de 2027 22 de junio de 2026; diciembre de 2026 22 de mayo de 2026; Avanzó 31 días (≈1.0 meses)\n- Filipinas: enero de 2027 22 de diciembre de 2026; diciembre de 2026 22 de noviembre de 2026; Avanzó 30 días (≈1.0 meses)\nFechas de presentación (Tabla B):\n- Resto del mundo: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n- China continental: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n- India: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n- México: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n- Filipinas: enero de 2027 Al día (C); diciembre de 2026 Al día (C); Sin cambio\n¿Cuánto adelanta la Tabla B?\n- Resto del mundo: la Tabla B está al día y la Tabla A es 22 de diciembre de 2026.\n- China continental: la Tabla B está al día y la Tabla A es 22 de diciembre de 2026.\n- India: la Tabla B está al día y la Tabla A es 22 de diciembre de 2026.\n- México: la Tabla B está al día y la Tabla A es 22 de junio de 2026.\n- Filipinas: la Tabla B está al día y la Tabla A es 22 de diciembre de 2026.\nÚltimos 6 y 12 meses (Fechas de acción final (Tabla A)):\n- Resto del mundo: Últimos 6 boletines (desde julio de 2026): 1 de enero de 2025 → 22 de diciembre de 2026, neto +720 días (≈23.7 meses). Avanzó en 6, sin cambio en 0, retrocedió en 0.\n- Resto del mundo: Últimos 12 boletines (desde enero de 2026): 1 de febrero de 2024 → 22 de diciembre de 2026, neto +1055 días (≈34.7 meses). Avanzó en 8, sin cambio en 4, retrocedió en 0.\n- China continental: Últimos 6 boletines (desde julio de 2026): 1 de enero de 2025 → 22 de diciembre de 2026, neto +720 días (≈23.7 meses). Avanzó en 6, sin cambio en 0, retrocedió en 0.\n- China continental: Últimos 12 boletines (desde enero de 2026): 1 de febrero de 2024 → 22 de diciembre de 2026, neto +1055 días (≈34.7 meses). Avanzó en 8, sin cambio en 4, retrocedió en 0.\n- India: Últimos 6 boletines (desde julio de 2026): 1 de enero de 2025 → 22 de diciembre de 2026, neto +720 días (≈23.7 meses). Avanzó en 6, sin cambio en 0, retrocedió en 0.\n- India: Últimos 12 boletines (desde enero de 2026): 1 de febrero de 2024 → 22 de diciembre de 2026, neto +1055 días (≈34.7 meses). Avanzó en 8, sin cambio en 4, retrocedió en 0.\n- México: Últimos 6 boletines (desde julio de 2026): 1 de enero de 2024 → 22 de junio de 2026, neto +903 días (≈29.7 meses). Avanzó en 6, sin cambio en 0, retrocedió en 0.\n- México: Últimos 12 boletines (desde enero de 2026): 1 de febrero de 2023 → 22 de junio de 2026, neto +1237 días (≈40.6 meses). Avanzó en 8, sin cambio en 4, retrocedió en 0.\n- Filipinas: Últimos 6 boletines (desde julio de 2026): 1 de enero de 2025 → 22 de diciembre de 2026, neto +720 días (≈23.7 meses). Avanzó en 6, sin cambio en 0, retrocedió en 0.\n- Filipinas: Últimos 12 boletines (desde enero de 2026): 1 de febrero de 2024 → 22 de diciembre de 2026, neto +1055 días (≈34.7 meses). Avanzó en 8, sin cambio en 4, retrocedió en 0."
+}
