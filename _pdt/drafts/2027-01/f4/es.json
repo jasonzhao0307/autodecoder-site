@@ -1,0 +1,69 @@
+{
+ "facts_hash": "220cebc2621fe6d2",
+ "written": "2026-12-24",
+ "model": "claude-sonnet-5-5",
+ "attempts": 1,
+ "review": {
+  "approved": true,
+  "issues": []
+ },
+ "draft": {
+  "summary": [
+   "En el Boletín de Visas de enero de 2027, las fechas de F4 (Hermanos de Ciudadanos) no cambiaron respecto de diciembre de 2026.",
+   "Esto aplica a la Tabla A (fechas de acción final) y a la Tabla B (fechas de presentación) para Resto del mundo, China continental, India, México y Filipinas.",
+   "Para el formulario I-485, USCIS indica que los solicitantes familiares usen la Tabla B este mes."
+  ],
+  "sections": [
+   {
+    "heading": "Las fechas de F4 se mantuvieron sin cambio en enero de 2027",
+    "paragraphs": [
+     "En el Boletín de Visas de enero de 2027, la categoría F4 (Hermanos de Ciudadanos) quedó igual que en diciembre de 2026 en ambas tablas y en los cinco países listados.",
+     "Tabla A (fechas de acción final): Resto del mundo y China continental, 22 de octubre de 2012; India, 15 de febrero de 2007; México, 22 de abril de 2001; Filipinas, 15 de mayo de 2009.",
+     "Tabla B (fechas de presentación): Resto del mundo y China continental, 1 de noviembre de 2012; India, 15 de agosto de 2007; México, 30 de abril de 2001; Filipinas, 15 de noviembre de 2009."
+    ]
+   },
+   {
+    "heading": "Cuánto se adelanta la Tabla B respecto de la Tabla A en F4",
+    "paragraphs": [
+     "La Tabla B muestra fechas más tardías (más adelantadas) que la Tabla A. La diferencia varía según el país en F4: Resto del mundo, 10 días (≈0.3 meses); China continental, 10 días (≈0.3 meses); México, 8 días (≈0.3 meses).",
+     "En India la Tabla B va 181 días (≈5.9 meses) por delante de la Tabla A. En Filipinas va 184 días (≈6.0 meses) por delante. Estas dos son las diferencias más amplias entre los cinco países listados."
+    ]
+   },
+   {
+    "heading": "Qué muestran los últimos 6 y 12 boletines de F4 en la Tabla A",
+    "paragraphs": [
+     "Este historial cubre solo la Tabla A (fechas de acción final). En Resto del mundo y China continental, la fecha pasó del 1 de enero de 2009 al 22 de octubre de 2012 en los últimos 6 boletines (neto +1390 días, ≈45.7 meses; avanzó en 3, sin cambio en 3, retrocedió en 0). En los últimos 12 boletines, pasó del 8 de enero de 2008 al 22 de octubre de 2012 (neto +1749 días, ≈57.5 meses; avanzó en 7, sin cambio en 5, retrocedió en 0).",
+     "Filipinas: en 6 boletines, del 1 de agosto de 2007 al 15 de mayo de 2009 (neto +653 días, ≈21.5 meses; avanzó en 3, sin cambio en 3). En 12 boletines, del 22 de julio de 2006 al 15 de mayo de 2009 (neto +1028 días, ≈33.8 meses; avanzó en 7, sin cambio en 5). En ambos periodos retrocedió en 0.",
+     "India: del 1 de noviembre de 2006 al 15 de febrero de 2007 (neto +106 días, ≈3.5 meses) en 6 y en 12 boletines. En 6 avanzó en 2 y quedó sin cambio en 4; en 12 avanzó en 2 y quedó sin cambio en 10. México: del 8 de abril de 2001 al 22 de abril de 2001 (neto +14 días, ≈0.5 meses). En 6 boletines avanzó en 1 y quedó sin cambio en 5; en 12 avanzó en 1 y quedó sin cambio en 11. En ambos países retrocedió en 0."
+    ]
+   },
+   {
+    "heading": "Qué tabla indica USCIS para el I-485 en enero de 2027",
+    "paragraphs": [
+     "Para enero de 2027, USCIS indica que los solicitantes familiares usen la tabla de fechas de presentación (Tabla B) para el formulario I-485, la solicitud de ajuste de estatus.",
+     "Si su fecha de prioridad es anterior a la fecha de la Tabla B de su categoría y país, es posible que pueda presentar su solicitud de ajuste de estatus este mes. Los demás requisitos de elegibilidad deben cumplirse igualmente."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "¿Cambiaron las fechas de F4 en el Boletín de Visas de enero de 2027?",
+    "a": "No. Las fechas de F4 quedaron sin cambio respecto de diciembre de 2026 en la Tabla A (fechas de acción final) y en la Tabla B (fechas de presentación) para Resto del mundo, China continental, India, México y Filipinas."
+   },
+   {
+    "q": "¿Qué tabla indica USCIS para el I-485 de F4 en enero de 2027?",
+    "a": "USCIS indica que los solicitantes familiares usen la Tabla B (fechas de presentación) para el formulario I-485 en enero de 2027. Si su fecha de prioridad es anterior a la fecha de la Tabla B de su país, es posible que pueda presentar la solicitud; deben cumplirse los demás requisitos."
+   },
+   {
+    "q": "¿Cuál es la fecha de F4 para México en enero de 2027?",
+    "a": "Para México, la Tabla A (fecha de acción final) es el 22 de abril de 2001 y la Tabla B (fecha de presentación) es el 30 de abril de 2001. Ambas quedaron sin cambio respecto de diciembre de 2026."
+   },
+   {
+    "q": "¿Cuánto se adelanta la Tabla B de F4 en India y Filipinas?",
+    "a": "En India, la Tabla B va 181 días (≈5.9 meses) por delante de la Tabla A. En Filipinas va 184 días (≈6.0 meses) por delante. Esto significa que las fechas de la Tabla B son más tardías que las de la Tabla A."
+   }
+  ],
+  "meta_description": "Boletín de Visas de enero de 2027, F4: las Tablas A y B no cambiaron respecto de diciembre de 2026 en los cinco países listados."
+ },
+ "facts": "Language: es\nBulletin: enero de 2027 Visa Bulletin, released 22 de diciembre de 2026\nPrevious bulletin: diciembre de 2026\nCategory group: F4\n\nWhich chart USCIS accepts for I-485 this month: Para enero de 2027, USCIS indica que los solicitantes familiares deben usar la tabla de fechas de presentación (Tabla B) para presentar el formulario I-485. Si su fecha de prioridad es anterior a la fecha de la Tabla B de su categoría y país, es posible que pueda presentar su solicitud de ajuste de estatus este mes (deben cumplirse los demás requisitos).\n\n== F4 Hermanos de Ciudadanos (F4) ==\nSummary: En el Boletín de Visas de enero de 2027, las fechas de acción final de F4 no cambiaron en 5.\nFechas de acción final (Tabla A):\n- Resto del mundo: enero de 2027 22 de octubre de 2012; diciembre de 2026 22 de octubre de 2012; Sin cambio\n- China continental: enero de 2027 22 de octubre de 2012; diciembre de 2026 22 de octubre de 2012; Sin cambio\n- India: enero de 2027 15 de febrero de 2007; diciembre de 2026 15 de febrero de 2007; Sin cambio\n- México: enero de 2027 22 de abril de 2001; diciembre de 2026 22 de abril de 2001; Sin cambio\n- Filipinas: enero de 2027 15 de mayo de 2009; diciembre de 2026 15 de mayo de 2009; Sin cambio\nFechas de presentación (Tabla B):\n- Resto del mundo: enero de 2027 1 de noviembre de 2012; diciembre de 2026 1 de noviembre de 2012; Sin cambio\n- China continental: enero de 2027 1 de noviembre de 2012; diciembre de 2026 1 de noviembre de 2012; Sin cambio\n- India: enero de 2027 15 de agosto de 2007; diciembre de 2026 15 de agosto de 2007; Sin cambio\n- México: enero de 2027 30 de abril de 2001; diciembre de 2026 30 de abril de 2001; Sin cambio\n- Filipinas: enero de 2027 15 de noviembre de 2009; diciembre de 2026 15 de noviembre de 2009; Sin cambio\n¿Cuánto adelanta la Tabla B?\n- Resto del mundo: la Tabla B va 10 días (≈0.3 meses) por delante de la Tabla A.\n- China continental: la Tabla B va 10 días (≈0.3 meses) por delante de la Tabla A.\n- India: la Tabla B va 181 días (≈5.9 meses) por delante de la Tabla A.\n- México: la Tabla B va 8 días (≈0.3 meses) por delante de la Tabla A.\n- Filipinas: la Tabla B va 184 días (≈6.0 meses) por delante de la Tabla A.\nÚltimos 6 y 12 meses (Fechas de acción final (Tabla A)):\n- Resto del mundo: Últimos 6 boletines (desde julio de 2026): 1 de enero de 2009 → 22 de octubre de 2012, neto +1390 días (≈45.7 meses). Avanzó en 3, sin cambio en 3, retrocedió en 0.\n- Resto del mundo: Últimos 12 boletines (desde enero de 2026): 8 de enero de 2008 → 22 de octubre de 2012, neto +1749 días (≈57.5 meses). Avanzó en 7, sin cambio en 5, retrocedió en 0.\n- China continental: Últimos 6 boletines (desde julio de 2026): 1 de enero de 2009 → 22 de octubre de 2012, neto +1390 días (≈45.7 meses). Avanzó en 3, sin cambio en 3, retrocedió en 0.\n- China continental: Últimos 12 boletines (desde enero de 2026): 8 de enero de 2008 → 22 de octubre de 2012, neto +1749 días (≈57.5 meses). Avanzó en 7, sin cambio en 5, retrocedió en 0.\n- India: Últimos 6 boletines (desde julio de 2026): 1 de noviembre de 2006 → 15 de febrero de 2007, neto +106 días (≈3.5 meses). Avanzó en 2, sin cambio en 4, retrocedió en 0.\n- India: Últimos 12 boletines (desde enero de 2026): 1 de noviembre de 2006 → 15 de febrero de 2007, neto +106 días (≈3.5 meses). Avanzó en 2, sin cambio en 10, retrocedió en 0.\n- México: Últimos 6 boletines (desde julio de 2026): 8 de abril de 2001 → 22 de abril de 2001, neto +14 días (≈0.5 meses). Avanzó en 1, sin cambio en 5, retrocedió en 0.\n- México: Últimos 12 boletines (desde enero de 2026): 8 de abril de 2001 → 22 de abril de 2001, neto +14 días (≈0.5 meses). Avanzó en 1, sin cambio en 11, retrocedió en 0.\n- Filipinas: Últimos 6 boletines (desde julio de 2026): 1 de agosto de 2007 → 15 de mayo de 2009, neto +653 días (≈21.5 meses). Avanzó en 3, sin cambio en 3, retrocedió en 0.\n- Filipinas: Últimos 12 boletines (desde enero de 2026): 22 de julio de 2006 → 15 de mayo de 2009, neto +1028 días (≈33.8 meses). Avanzó en 7, sin cambio en 5, retrocedió en 0."
+}
