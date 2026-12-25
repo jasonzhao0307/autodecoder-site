@@ -1,0 +1,68 @@
+{
+ "facts_hash": "960abc2e82fef380",
+ "written": "2026-12-25",
+ "model": "claude-sonnet-5-5",
+ "attempts": 1,
+ "review": {
+  "approved": true,
+  "issues": []
+ },
+ "draft": {
+  "summary": [
+   "F1 Final Action Dates (Table A) did not change in the January 2027 Visa Bulletin for All Other Countries, China (mainland-born), India, Mexico or the Philippines.",
+   "The one movement was in Dates for Filing (Table B). Mexico advanced 182 days (≈6.0 months), from Dec 1, 2008 to Jun 1, 2009. The other four F1 Table B dates were unchanged.",
+   "USCIS says family-sponsored applicants are to use the Dates for Filing chart for Form I-485 this month."
+  ],
+  "sections": [
+   {
+    "heading": "F1 Final Action Dates are unchanged for all five columns",
+    "paragraphs": [
+     "Final Action Dates (Table A) show which priority dates have reached the point where a green card may be approved. In January 2027, F1 (Unmarried Sons and Daughters of U.S. Citizens) held the same dates as in December 2026.",
+     "All Other Countries, China (mainland-born) and India each stayed at Jan 22, 2021. Mexico stayed at Sep 22, 2008. The Philippines stayed at Nov 1, 2013."
+    ]
+   },
+   {
+    "heading": "Only Mexico's F1 Dates for Filing moved, advancing 182 days",
+    "paragraphs": [
+     "Dates for Filing (Table B) for F1 Mexico advanced from Dec 1, 2008 to Jun 1, 2009. That is 182 days (≈6.0 months).",
+     "F1 Table B dates did not change for All Other Countries, China (mainland-born), India or the Philippines. The first three stayed at Feb 1, 2021, and the Philippines stayed at Apr 22, 2015."
+    ]
+   },
+   {
+    "heading": "Table B is ahead of Table A by 10 to 537 days, and USCIS is using Table B",
+    "paragraphs": [
+     "Table B dates are later than Table A dates. For F1 All Other Countries, China (mainland-born) and India, Table B (Feb 1, 2021) is 10 days (≈0.3 months) ahead of Table A (Jan 22, 2021). For Mexico, Table B (Jun 1, 2009) is 252 days (≈8.3 months) ahead of Table A (Sep 22, 2008). For the Philippines, Table B (Apr 22, 2015) is 537 days (≈17.6 months) ahead of Table A (Nov 1, 2013).",
+     "For January 2027, USCIS says family-sponsored applicants are to use the Dates for Filing chart (Table B) for Form I-485. If your priority date is earlier than the Table B date for your category and country, you may be able to file your adjustment of status application this month. Other eligibility requirements still apply."
+    ]
+   },
+   {
+    "heading": "F1 Final Action Dates over the last 6 and 12 bulletins",
+    "paragraphs": [
+     "This history covers Final Action Dates (Table A) only. For F1 All Other Countries, China (mainland-born) and India, the date moved from Feb 1, 2018 to Jan 22, 2021 over the last 6 bulletins (since July 2026). That is a net gain of 1086 days (≈35.7 months), with 3 advances, 3 unchanged and 0 retrogressions. Over the last 12 bulletins (since January 2026), it moved from Nov 8, 2016 to Jan 22, 2021, a net gain of 1536 days (≈50.5 months). That includes 6 advances, 6 unchanged and 0 retrogressions.",
+     "F1 Mexico moved from Nov 8, 2007 to Sep 22, 2008 over 6 bulletins, a net gain of 319 days (≈10.5 months), with 4 advances and 2 unchanged. Over 12 bulletins it moved from Sep 1, 2006 to Sep 22, 2008, a net gain of 752 days (≈24.7 months), with 8 advances and 4 unchanged. There were no retrogressions in either period.",
+     "F1 Philippines moved from May 1, 2013 to Nov 1, 2013 over 6 bulletins, a net gain of 184 days (≈6.0 months), with 1 advance and 5 unchanged. Over 12 bulletins it moved from Mar 1, 2013 to Nov 1, 2013, a net gain of 245 days (≈8.0 months), with 2 advances and 10 unchanged. There were no retrogressions in either period."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Did F1 Final Action Dates change in the January 2027 Visa Bulletin?",
+    "a": "No. F1 Final Action Dates were unchanged for All Other Countries, China (mainland-born), India, Mexico and the Philippines. All Other Countries, China and India are at Jan 22, 2021. Mexico is at Sep 22, 2008. The Philippines is at Nov 1, 2013."
+   },
+   {
+    "q": "Which chart does USCIS accept for F1 I-485 filing in January 2027?",
+    "a": "USCIS says family-sponsored applicants are to use the Dates for Filing chart (Table B) this month. If your priority date is earlier than the Table B date for your category and country, you may be able to file. Other eligibility requirements still apply."
+   },
+   {
+    "q": "How much did the F1 Mexico Dates for Filing move in January 2027?",
+    "a": "It advanced 182 days (≈6.0 months), from Dec 1, 2008 in the December 2026 bulletin to Jun 1, 2009 in the January 2027 bulletin. This is the Dates for Filing (Table B) date, not the Final Action Date, which stayed at Sep 22, 2008."
+   },
+   {
+    "q": "What are the F1 Philippines dates in the January 2027 Visa Bulletin?",
+    "a": "The F1 Philippines Final Action Date is Nov 1, 2013, and the Dates for Filing date is Apr 22, 2015. Both are unchanged from December 2026. Table B is 537 days (≈17.6 months) ahead of Table A."
+   }
+  ],
+  "meta_description": "F1 January 2027 Visa Bulletin: Final Action Dates unchanged for all five columns; Mexico's Dates for Filing advanced 182 days to Jun 1, 2009."
+ },
+ "facts": "Language: en\nBulletin: January 2027 Visa Bulletin, released Dec 22, 2026\nPrevious bulletin: December 2026\nCategory group: F1\n\nWhich chart USCIS accepts for I-485 this month: For January 2027, USCIS says family-sponsored applicants must use the Dates for Filing chart (Table B) to file Form I-485. If your priority date is earlier than the Table B date for your category and country, you may be able to file your adjustment of status application this month (other eligibility requirements still apply).\n\n== F1 Unmarried Sons and Daughters of U.S. Citizens (F1) ==\nSummary: In the January 2027 Visa Bulletin, F1 Final Action Dates held steady for 5.\nFinal Action Dates (Table A):\n- All other countries: January 2027 Jan 22, 2021; December 2026 Jan 22, 2021; No change\n- China (mainland-born): January 2027 Jan 22, 2021; December 2026 Jan 22, 2021; No change\n- India: January 2027 Jan 22, 2021; December 2026 Jan 22, 2021; No change\n- Mexico: January 2027 Sep 22, 2008; December 2026 Sep 22, 2008; No change\n- Philippines: January 2027 Nov 1, 2013; December 2026 Nov 1, 2013; No change\nDates for Filing (Table B):\n- All other countries: January 2027 Feb 1, 2021; December 2026 Feb 1, 2021; No change\n- China (mainland-born): January 2027 Feb 1, 2021; December 2026 Feb 1, 2021; No change\n- India: January 2027 Feb 1, 2021; December 2026 Feb 1, 2021; No change\n- Mexico: January 2027 Jun 1, 2009; December 2026 Dec 1, 2008; Advanced 182 days (≈6.0 months)\n- Philippines: January 2027 Apr 22, 2015; December 2026 Apr 22, 2015; No change\nHow far ahead is Table B?\n- All other countries: Table B is 10 days (≈0.3 months) ahead of Table A.\n- China (mainland-born): Table B is 10 days (≈0.3 months) ahead of Table A.\n- India: Table B is 10 days (≈0.3 months) ahead of Table A.\n- Mexico: Table B is 252 days (≈8.3 months) ahead of Table A.\n- Philippines: Table B is 537 days (≈17.6 months) ahead of Table A.\nLast 6 and 12 months (Final Action Dates (Table A)):\n- All other countries: Last 6 bulletins (since July 2026): Feb 1, 2018 → Jan 22, 2021, net +1086 days (≈35.7 months). Advanced in 3, unchanged in 3, retrogressed in 0.\n- All other countries: Last 12 bulletins (since January 2026): Nov 8, 2016 → Jan 22, 2021, net +1536 days (≈50.5 months). Advanced in 6, unchanged in 6, retrogressed in 0.\n- China (mainland-born): Last 6 bulletins (since July 2026): Feb 1, 2018 → Jan 22, 2021, net +1086 days (≈35.7 months). Advanced in 3, unchanged in 3, retrogressed in 0.\n- China (mainland-born): Last 12 bulletins (since January 2026): Nov 8, 2016 → Jan 22, 2021, net +1536 days (≈50.5 months). Advanced in 6, unchanged in 6, retrogressed in 0.\n- India: Last 6 bulletins (since July 2026): Feb 1, 2018 → Jan 22, 2021, net +1086 days (≈35.7 months). Advanced in 3, unchanged in 3, retrogressed in 0.\n- India: Last 12 bulletins (since January 2026): Nov 8, 2016 → Jan 22, 2021, net +1536 days (≈50.5 months). Advanced in 6, unchanged in 6, retrogressed in 0.\n- Mexico: Last 6 bulletins (since July 2026): Nov 8, 2007 → Sep 22, 2008, net +319 days (≈10.5 months). Advanced in 4, unchanged in 2, retrogressed in 0.\n- Mexico: Last 12 bulletins (since January 2026): Sep 1, 2006 → Sep 22, 2008, net +752 days (≈24.7 months). Advanced in 8, unchanged in 4, retrogressed in 0.\n- Philippines: Last 6 bulletins (since July 2026): May 1, 2013 → Nov 1, 2013, net +184 days (≈6.0 months). Advanced in 1, unchanged in 5, retrogressed in 0.\n- Philippines: Last 12 bulletins (since January 2026): Mar 1, 2013 → Nov 1, 2013, net +245 days (≈8.0 months). Advanced in 2, unchanged in 10, retrogressed in 0."
+}
