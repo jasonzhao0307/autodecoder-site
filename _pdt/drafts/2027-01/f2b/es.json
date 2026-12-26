@@ -1,0 +1,68 @@
+{
+ "facts_hash": "7cb840f2f79f4cac",
+ "written": "2026-12-26",
+ "model": "claude-sonnet-5-5",
+ "attempts": 1,
+ "review": {
+  "approved": true,
+  "issues": []
+ },
+ "draft": {
+  "summary": [
+   "En el Boletín de Visas de enero de 2027, las fechas de acción final de F2B (Tabla A) no cambiaron en ninguno de los cinco países.",
+   "En la Tabla B (fechas de presentación), México avanzó 92 días (≈3.0 meses), hasta el 22 de junio de 2011. Filipinas también avanzó 92 días (≈3.0 meses), hasta el 1 de enero de 2015.",
+   "Resto del mundo, China continental e India no cambiaron en la Tabla B."
+  ],
+  "sections": [
+   {
+    "heading": "La Tabla A de F2B no cambió en enero de 2027",
+    "paragraphs": [
+     "En la categoría F2B (hijos adultos solteros de residentes permanentes), la Tabla A (fechas de acción final) quedó igual que en diciembre de 2026 para los cinco países. Resto del mundo, China continental e India siguen en el 22 de agosto de 2020. México sigue en el 15 de mayo de 2010 y Filipinas en el 1 de octubre de 2013."
+    ]
+   },
+   {
+    "heading": "En la Tabla B, México y Filipinas avanzaron 92 días",
+    "paragraphs": [
+     "En la Tabla B (fechas de presentación) de F2B, México pasó del 22 de marzo de 2011 al 22 de junio de 2011. Filipinas pasó del 1 de octubre de 2014 al 1 de enero de 2015. Cada uno avanzó 92 días (≈3.0 meses).",
+     "En la Tabla B de F2B, Resto del mundo, China continental e India se mantienen en el 1 de septiembre de 2020, sin cambio frente a diciembre de 2026.",
+     "Para enero de 2027, USCIS indica que los solicitantes familiares usen la Tabla B para presentar el formulario I-485. Si su fecha de prioridad es anterior a la fecha de la Tabla B de su categoría y país, es posible que pueda presentar su solicitud de ajuste de estatus este mes. Los demás requisitos de elegibilidad deben cumplirse."
+    ]
+   },
+   {
+    "heading": "Cuánto va la Tabla B por delante de la Tabla A en F2B",
+    "paragraphs": [
+     "La Tabla B tiene fechas más recientes (más adelantadas) que la Tabla A. En Resto del mundo, China continental e India, la diferencia es de 10 días (≈0.3 meses).",
+     "En México, la Tabla B va 403 días (≈13.2 meses) por delante de la Tabla A. En Filipinas, la diferencia es de 457 días (≈15.0 meses)."
+    ]
+   },
+   {
+    "heading": "Historial de la Tabla A de F2B en los últimos 6 y 12 boletines",
+    "paragraphs": [
+     "Resto del mundo, China continental e India tienen el mismo historial en la Tabla A. En los últimos 6 boletines (desde julio de 2026), la fecha pasó del 22 de noviembre de 2017 al 22 de agosto de 2020, un neto de +1004 días (≈33.0 meses): avanzó en 3, sin cambio en 3 y retrocedió en 0. En los últimos 12 boletines (desde enero de 2026), pasó del 1 de diciembre de 2016 al 22 de agosto de 2020, un neto de +1360 días (≈44.7 meses): avanzó en 6, sin cambio en 6 y retrocedió en 0.",
+     "México, en los últimos 6 boletines, pasó del 15 de febrero de 2009 al 15 de mayo de 2010, un neto de +454 días (≈14.9 meses): avanzó en 1, sin cambio en 5 y retrocedió en 0. En los últimos 12 boletines, pasó del 15 de noviembre de 2008 al 15 de mayo de 2010, un neto de +546 días (≈17.9 meses): avanzó en 2, sin cambio en 10 y retrocedió en 0.",
+     "Filipinas, en los últimos 6 boletines, pasó del 15 de mayo de 2013 al 1 de octubre de 2013, un neto de +139 días (≈4.6 meses): avanzó en 2, sin cambio en 4 y retrocedió en 0. En los últimos 12 boletines, pasó del 22 de diciembre de 2012 al 1 de octubre de 2013, un neto de +283 días (≈9.3 meses): avanzó en 4, sin cambio en 8 y retrocedió en 0."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "¿Qué cambió en F2B en el Boletín de Visas de enero de 2027?",
+    "a": "En la Tabla A (fechas de acción final) no cambió ningún país. En la Tabla B (fechas de presentación), México avanzó 92 días (≈3.0 meses) y Filipinas también avanzó 92 días (≈3.0 meses). Resto del mundo, China continental e India no cambiaron en la Tabla B."
+   },
+   {
+    "q": "¿Qué tabla usa USCIS para el I-485 en F2B en enero de 2027?",
+    "a": "USCIS indica que, para enero de 2027, los solicitantes familiares usen la Tabla B (fechas de presentación) para presentar el formulario I-485. Si su fecha de prioridad es anterior a la fecha de la Tabla B de su categoría y país, es posible que pueda presentar su solicitud este mes, siempre que cumpla los demás requisitos."
+   },
+   {
+    "q": "¿Cuál es la fecha de la Tabla B de F2B para México en enero de 2027?",
+    "a": "Es el 22 de junio de 2011. En diciembre de 2026 era el 22 de marzo de 2011, así que avanzó 92 días (≈3.0 meses). La Tabla A de México sigue en el 15 de mayo de 2010, por lo que la Tabla B va 403 días (≈13.2 meses) por delante."
+   },
+   {
+    "q": "¿Cuál es la fecha de la Tabla B de F2B para Filipinas en enero de 2027?",
+    "a": "Es el 1 de enero de 2015. En diciembre de 2026 era el 1 de octubre de 2014, así que avanzó 92 días (≈3.0 meses). La Tabla A de Filipinas sigue en el 1 de octubre de 2013, por lo que la Tabla B va 457 días (≈15.0 meses) por delante."
+   }
+  ],
+  "meta_description": "Boletín de Visas de enero de 2027, F2B: la Tabla A no cambió; en la Tabla B, México y Filipinas avanzaron 92 días."
+ },
+ "facts": "Language: es\nBulletin: enero de 2027 Visa Bulletin, released 22 de diciembre de 2026\nPrevious bulletin: diciembre de 2026\nCategory group: F2B\n\nWhich chart USCIS accepts for I-485 this month: Para enero de 2027, USCIS indica que los solicitantes familiares deben usar la tabla de fechas de presentación (Tabla B) para presentar el formulario I-485. Si su fecha de prioridad es anterior a la fecha de la Tabla B de su categoría y país, es posible que pueda presentar su solicitud de ajuste de estatus este mes (deben cumplirse los demás requisitos).\n\n== F2B Hijos Adultos Solteros de Residentes Permanentes (F2B) ==\nSummary: En el Boletín de Visas de enero de 2027, las fechas de acción final de F2B no cambiaron en 5.\nFechas de acción final (Tabla A):\n- Resto del mundo: enero de 2027 22 de agosto de 2020; diciembre de 2026 22 de agosto de 2020; Sin cambio\n- China continental: enero de 2027 22 de agosto de 2020; diciembre de 2026 22 de agosto de 2020; Sin cambio\n- India: enero de 2027 22 de agosto de 2020; diciembre de 2026 22 de agosto de 2020; Sin cambio\n- México: enero de 2027 15 de mayo de 2010; diciembre de 2026 15 de mayo de 2010; Sin cambio\n- Filipinas: enero de 2027 1 de octubre de 2013; diciembre de 2026 1 de octubre de 2013; Sin cambio\nFechas de presentación (Tabla B):\n- Resto del mundo: enero de 2027 1 de septiembre de 2020; diciembre de 2026 1 de septiembre de 2020; Sin cambio\n- China continental: enero de 2027 1 de septiembre de 2020; diciembre de 2026 1 de septiembre de 2020; Sin cambio\n- India: enero de 2027 1 de septiembre de 2020; diciembre de 2026 1 de septiembre de 2020; Sin cambio\n- México: enero de 2027 22 de junio de 2011; diciembre de 2026 22 de marzo de 2011; Avanzó 92 días (≈3.0 meses)\n- Filipinas: enero de 2027 1 de enero de 2015; diciembre de 2026 1 de octubre de 2014; Avanzó 92 días (≈3.0 meses)\n¿Cuánto adelanta la Tabla B?\n- Resto del mundo: la Tabla B va 10 días (≈0.3 meses) por delante de la Tabla A.\n- China continental: la Tabla B va 10 días (≈0.3 meses) por delante de la Tabla A.\n- India: la Tabla B va 10 días (≈0.3 meses) por delante de la Tabla A.\n- México: la Tabla B va 403 días (≈13.2 meses) por delante de la Tabla A.\n- Filipinas: la Tabla B va 457 días (≈15.0 meses) por delante de la Tabla A.\nÚltimos 6 y 12 meses (Fechas de acción final (Tabla A)):\n- Resto del mundo: Últimos 6 boletines (desde julio de 2026): 22 de noviembre de 2017 → 22 de agosto de 2020, neto +1004 días (≈33.0 meses). Avanzó en 3, sin cambio en 3, retrocedió en 0.\n- Resto del mundo: Últimos 12 boletines (desde enero de 2026): 1 de diciembre de 2016 → 22 de agosto de 2020, neto +1360 días (≈44.7 meses). Avanzó en 6, sin cambio en 6, retrocedió en 0.\n- China continental: Últimos 6 boletines (desde julio de 2026): 22 de noviembre de 2017 → 22 de agosto de 2020, neto +1004 días (≈33.0 meses). Avanzó en 3, sin cambio en 3, retrocedió en 0.\n- China continental: Últimos 12 boletines (desde enero de 2026): 1 de diciembre de 2016 → 22 de agosto de 2020, neto +1360 días (≈44.7 meses). Avanzó en 6, sin cambio en 6, retrocedió en 0.\n- India: Últimos 6 boletines (desde julio de 2026): 22 de noviembre de 2017 → 22 de agosto de 2020, neto +1004 días (≈33.0 meses). Avanzó en 3, sin cambio en 3, retrocedió en 0.\n- India: Últimos 12 boletines (desde enero de 2026): 1 de diciembre de 2016 → 22 de agosto de 2020, neto +1360 días (≈44.7 meses). Avanzó en 6, sin cambio en 6, retrocedió en 0.\n- México: Últimos 6 boletines (desde julio de 2026): 15 de febrero de 2009 → 15 de mayo de 2010, neto +454 días (≈14.9 meses). Avanzó en 1, sin cambio en 5, retrocedió en 0.\n- México: Últimos 12 boletines (desde enero de 2026): 15 de noviembre de 2008 → 15 de mayo de 2010, neto +546 días (≈17.9 meses). Avanzó en 2, sin cambio en 10, retrocedió en 0.\n- Filipinas: Últimos 6 boletines (desde julio de 2026): 15 de mayo de 2013 → 1 de octubre de 2013, neto +139 días (≈4.6 meses). Avanzó en 2, sin cambio en 4, retrocedió en 0.\n- Filipinas: Últimos 12 boletines (desde enero de 2026): 22 de diciembre de 2012 → 1 de octubre de 2013, neto +283 días (≈9.3 meses). Avanzó en 4, sin cambio en 8, retrocedió en 0."
+}
